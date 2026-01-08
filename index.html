@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danieles Sillones</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #050505; color: #e5e7eb; }
+        .font-tech { font-family: 'Orbitron', sans-serif; }
+        
+        /* Efecto Neón y Vidrio */
+        .glass-card {
+            background: rgba(20, 20, 20, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .glass-card:hover {
+            border-color: #f59e0b;
+            box-shadow: 0 0 25px rgba(245, 158, 11, 0.2);
+            transform: translateY(-10px);
+        }
+
+        .neon-text { text-shadow: 0 0 10px rgba(245, 158, 11, 0.5); }
+        
+        .gradient-border {
+            background: linear-gradient(90deg, #f59e0b, #d97706);
+            height: 2px;
+            width: 0;
+            transition: width 0.5s ease;
+        }
+        section:hover .gradient-border { width: 100px; }
+
+        /* Background Animado sutil */
+        .bg-animate {
+            background: radial-gradient(circle at 50% 50%, #1a1a1a 0%, #050505 100%);
+        }
+    </style>
+</head>
+<body class="bg-animate">
+
+    <nav class="fixed w-full z-50 px-6 py-4">
+        <div class="max-w-7xl mx-auto glass-card rounded-2xl px-8 py-4 flex justify-between items-center">
+            <div class="font-tech text-xl tracking-[0.2em] font-bold text-white">
+                𝑫𝑨𝑵𝑰𝑬𝑳𝑬𝑺 <span class="text-amber-500">𝑺𝑰𝑳𝑳𝑶𝑵𝑬𝑺</span>
+            </div>
+            <div class="hidden md:flex space-x-10 text-xs font-tech tracking-widest uppercase">
+                <a href="#inicio" class="hover:text-amber-500 transition">INICIO</a>
+                <a href="#catalogo" class="hover:text-amber-500 transition">MODELOS</a>
+                <a href="#tecnologia" class="hover:text-amber-500 transition">CALIDAD</a>
+                <a href="#contacto" class="hover:text-amber-500 transition">REDES SOCIALES</a>
+            </div>
+            <a href="https://wa.me/5493624656549" class="bg-amber-500 text-black px-5 py-2 rounded-full font-tech text-[10px] font-bold hover:bg-white transition duration-500">
+                WHATSAPP LIVE
+            </a>
+        </div>
+    </nav>
+
+    <section id="inicio" class="relative h-screen flex items-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1600&q=80" 
+                 class="w-full h-full object-cover opacity-30 grayscale hover:grayscale-0 transition duration-1000" alt="Interior">
+        </div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-3xl">
+                <p class="font-tech text-amber-500 tracking-[0.5em] mb-4 text-sm"></p>
+                <h1 class="text-6xl md:text-8xl font-tech font-bold leading-none mb-6">REDEFINIENDO EL <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-amber-700">CONFORT.</span></h1>
+                <p class="text-gray-400 text-lg mb-10 border-l-2 border-amber-500 pl-6">SILLONES - PUFF - MESAS - RESPALDOS DE CAMA - RETAPIZADOS - MATERAS  RESTAURACIONES DE MUEBLES - SILLAS</p>
+                <div class="flex space-x-4">
+                    <a href="#catalogo" class="bg-white text-black px-10 py-4 rounded-sm font-tech text-xs font-bold hover:bg-amber-500 transition">EXPLORAR MODELOS</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tecnologia" class="py-24 border-y border-white/5 bg-black/50">
+        <div class="container mx-auto px-6 grid md:grid-cols-4 gap-12">
+            <div class="group">
+                <div class="text-amber-500 font-tech text-3xl mb-2">01</div>
+                <div class="gradient-border mb-4"></div>
+                <h4 class="font-tech text-xs tracking-widest mb-2">ESTRUCTURA</h4>
+                <p class="text-gray-500 text-sm italic">Madera maciza secada en horno, estabilidad molecular garantizada.</p>
+            </div>
+            <div class="group">
+                <div class="text-amber-500 font-tech text-3xl mb-2">02</div>
+                <div class="gradient-border mb-4"></div>
+                <h4 class="font-tech text-xs tracking-widest mb-2">TEXTILES</h4>
+                <p class="text-gray-500 text-sm italic">Tejidos inteligentes con tecnología anti-manchas y pet-friendly.</p>
+            </div>
+            <div class="group">
+                <div class="text-amber-500 font-tech text-3xl mb-2">03</div>
+                <div class="gradient-border mb-4"></div>
+                <h4 class="font-tech text-xs tracking-widest mb-2">MEDIOS DE PAGO</h4>
+                <p class="text-gray-500 text-sm italic">Efectivo - Transferencia Bancaria - Tarjetas de Debito - Dolares a Cotizacion del Dia.</p>
+            </div>
+            <div class="group">
+                <div class="text-amber-500 font-tech text-3xl mb-2">04</div>
+                <div class="gradient-border mb-4"></div>
+                <h4 class="font-tech text-xs tracking-widest mb-2">ENVÍOS</h4>
+                <p class="text-gray-500 text-sm italic">A Resistencia y Corrientes SIN COSTO. Al interior de las provincias de Chaco/Corrientes CON COSTO adicional dependiendo del transporte. ENVIOS A TODO EL PAIS.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="catalogo" class="py-24">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+                <div>
+                    <h2 class="text-4xl font-tech font-bold">MODELOS <span class="text-amber-500">ACTUALES</span></h2>
+                    <div class="gradient-border w-24 mt-4"></div>
+                </div>
+                <p class="text-gray-500 max-w-xs text-right hidden md:block text-xs uppercase tracking-tighter">Seleccione una unidad para iniciar la configuración y el presupuesto directo vía WhatsApp.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="glass-card rounded-3xl overflow-hidden group">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://scontent.fcnq2-2.fna.fbcdn.net/v/t39.30808-6/608411822_1297770595726984_3891170967268063642_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=833d8c&_nc_ohc=C3ImtH7dxRMQ7kNvwEnvC_B&_nc_oc=Adkbr0oydhx6I_ZJMS7WsGXBX0W1oHzeBf2OVk9Jp4OtMeyk-hfZUareAS_ZlJ-fDKw&_nc_zt=23&_nc_ht=scontent.fcnq2-2.fna&_nc_gid=CJ7w7R3ZNYS1KRkrTnuMkA&oh=00_AfqDWz-yQlIyCcqnUt8Mf_Gqy6m_t_HIMpU_7CeR576upw&oe=6965BEE6" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                        <div class="absolute top-4 right-4 bg-black/80 backdrop-blur-md px-3 py-1 rounded-full text-[10px] font-tech text-amber-500">NEW ARRIVAL</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-xl font-tech font-bold mb-2">Sillas y mesa</h3>
+                        <p class="text-gray-400 text-sm mb-6 leading-relaxed">Módulos configurables, costuras reforzadas y terminación en pana premium.</p>
+                        <a href="https://wa.me/5493624656549?text=Hola!%20Me%20interesa%20el%20modelo%20Sillón%20NEO-K" 
+                           class="block text-center border border-white/20 py-4 rounded-xl font-tech text-[10px] tracking-[0.2em] hover:bg-white hover:text-black transition">
+                            CONSULTAR PRECIO
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-3xl overflow-hidden group">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://scontent.fcnq2-2.fna.fbcdn.net/v/t39.30808-6/608904838_1297770742393636_1598808800829018839_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=833d8c&_nc_ohc=vGrOgFUnLGMQ7kNvwFepYqb&_nc_oc=AdmsrvD7fNHAGPvzDTDKirPJZdEwg0tALFHdAZRT9_cJ7014Eg06TfWi1dEK-N1VRS8&_nc_zt=23&_nc_ht=scontent.fcnq2-2.fna&_nc_gid=bIOQCYqjidTxvjrKZN7iMw&oh=00_AfrDKwRtkhgfxyJKqfFBp6XzkXb4Ntw6Lo3pliH7ic7NMw&oe=6965E31B" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-xl font-tech font-bold mb-2">Sillon</h3>
+                        <p class="text-gray-400 text-sm mb-6 leading-relaxed">Optimización de espacio con máxima profundidad para el relax absoluto.</p>
+                        <a href="https://wa.me/5493624656549?text=Hola!%20Me%20interesa%20el%20modelo%20Esquinero%20MATRIX" 
+                           class="block text-center border border-white/20 py-4 rounded-xl font-tech text-[10px] tracking-[0.2em] hover:bg-white hover:text-black transition">
+                            CONSULTAR PRECIO
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-3xl overflow-hidden group">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://scontent.fcnq2-1.fna.fbcdn.net/v/t39.30808-6/597920414_1284115770425800_4979628697121164154_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ybP-nVCamdIQ7kNvwGhschf&_nc_oc=AdmrY1qskVH3LUkoWb1JsBmX99_yPRiKUEY2x1g2GGJcDBMlX-ZGkj0GcJFv_30BJ5Y&_nc_zt=23&_nc_ht=scontent.fcnq2-1.fna&_nc_gid=hWIZaWW00hsfqHc0O3Z8mg&oh=00_Afp_6LaFSgcu2oGN8lOwPTdZu976_oRm_9NNrdCfyGFm2A&oe=6965D303" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-xl font-tech font-bold mb-2">Cortinas</h3>
+                        <p class="text-gray-400 text-sm mb-6 leading-relaxed">Optimización de espacio con máxima profundidad para el relax absoluto.</p>
+                        <a href="https://wa.me/5493624656549?text=Hola!%20Me%20interesa%20el%20modelo%20Esquinero%20MATRIX" 
+                           class="block text-center border border-white/20 py-4 rounded-xl font-tech text-[10px] tracking-[0.2em] hover:bg-white hover:text-black transition">
+                            CONSULTAR PRECIO
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-3xl overflow-hidden group">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://scontent.fcnq2-2.fna.fbcdn.net/v/t39.30808-6/600177099_1284115593759151_8729305891995176598_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=s_rMqgLBC-4Q7kNvwHmdE6w&_nc_oc=AdnbfANXWFGkjCJPQST44JSeXdwPn_E5deKDPS9Ij1dm1p9VzO1WWizTrmQVQLoqX-4&_nc_zt=23&_nc_ht=scontent.fcnq2-2.fna&_nc_gid=AFcbuflmZe9vCyZ9tu549w&oh=00_AfpYtWjyGEMxWigM4otItPjOfbF0ptt0d5QI_1D314DXng&oe=6965DBBA">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-xl font-tech font-bold mb-2">Cortinas 2</h3>
+                        <p class="text-gray-400 text-sm mb-6 leading-relaxed">Optimización de espacio con máxima profundidad para el relax absoluto.</p>
+                        <a href="https://wa.me/5493624656549?text=Hola!%20Me%20interesa%20el%20modelo%20Esquinero%20MATRIX" 
+                           class="block text-center border border-white/20 py-4 rounded-xl font-tech text-[10px] tracking-[0.2em] hover:bg-white hover:text-black transition">
+                            CONSULTAR PRECIO
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-3xl overflow-hidden group">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://scontent.fcnq2-1.fna.fbcdn.net/v/t39.30808-6/600344426_1284115600425817_355812921063073722_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=833d8c&_nc_ohc=LaDkFeRUhN4Q7kNvwHyM8Po&_nc_oc=AdnT3X22SorhJTuiNCE61Z_mTZqk3iUg8xgQAZv8ctV6YtRlo3Ztc_gy_WwUrJtJplE&_nc_zt=23&_nc_ht=scontent.fcnq2-1.fna&_nc_gid=rtf-ErGwDJpTNEOCq2bkiw&oh=00_Afp8wTicm4UBrQkQebyMHTAWwPZTRzqECZb7UFEgl1DDGg&oe=6965F7E8">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-xl font-tech font-bold mb-2">Sillas y Mesas 2</h3>
+                        <p class="text-gray-400 text-sm mb-6 leading-relaxed">Optimización de espacio con máxima profundidad para el relax absoluto.</p>
+                        <a href="https://wa.me/5493624656549?text=Hola!%20Me%20interesa%20el%20modelo%20Esquinero%20MATRIX" 
+                           class="block text-center border border-white/20 py-4 rounded-xl font-tech text-[10px] tracking-[0.2em] hover:bg-white hover:text-black transition">
+                            CONSULTAR PRECIO
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-3xl overflow-hidden group">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://scontent.fcnq2-1.fna.fbcdn.net/v/t39.30808-6/598073420_1284115540425823_1162003923358939695_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=833d8c&_nc_ohc=lEEziC3iZA0Q7kNvwF4aljn&_nc_oc=Adl46cDqakD-hEuAC4roTBuv-B0YOYFUyBBTD3HZPkc-FL8KfIXFAYIqhyYrYAi34cM&_nc_zt=23&_nc_ht=scontent.fcnq2-1.fna&_nc_gid=hFNMjlcKRqN9W7aqcGkFIA&oh=00_AfoOA7sGwfeQ0ACU8ROJ2VzAISsH2v21QJqRJv_tmy3hFQ&oe=6965D2F4">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-xl font-tech font-bold mb-2">Sillon 2</h3>
+                        <p class="text-gray-400 text-sm mb-6 leading-relaxed">Optimización de espacio con máxima profundidad para el relax absoluto.</p>
+                        <a href="https://wa.me/5493624656549?text=Hola!%20Me%20interesa%20el%20modelo%20Esquinero%20MATRIX" 
+                           class="block text-center border border-white/20 py-4 rounded-xl font-tech text-[10px] tracking-[0.2em] hover:bg-white hover:text-black transition">
+                            CONSULTAR PRECIO
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-3xl overflow-hidden group">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://scontent.fcnq2-2.fna.fbcdn.net/v/t39.30808-6/597589215_1284115723759138_6185279174430050834_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_JD2TB8bjQ0Q7kNvwF8N32Y&_nc_oc=AdlKbqvkCMTKmP31VVgfCH-OyiNHP0Ivgu_WqakmLp9LeaB5boMlf_NP5JJblzJ2qDQ&_nc_zt=23&_nc_ht=scontent.fcnq2-2.fna&_nc_gid=fp9iNm0tqXLuhCQe05llXw&oh=00_AfpW9P2KNqDo9aAtfKgzXN_hI8sjxs3mphn5EnanaZpuQg&oe=69660213">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-xl font-tech font-bold mb-2">Respaldo de Cama 2</h3>
+                        <p class="text-gray-400 text-sm mb-6 leading-relaxed">Optimización de espacio con máxima profundidad para el relax absoluto.</p>
+                        <a href="https://wa.me/5493624656549?text=Hola!%20Me%20interesa%20el%20modelo%20Esquinero%20MATRIX" 
+                           class="block text-center border border-white/20 py-4 rounded-xl font-tech text-[10px] tracking-[0.2em] hover:bg-white hover:text-black transition">
+                            CONSULTAR PRECIO
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-3xl overflow-hidden group">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://scontent.fcnq2-1.fna.fbcdn.net/v/t39.30808-6/597170111_1284115733759137_6283704775649908664_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Nvm0zzUyRq0Q7kNvwHvNRoB&_nc_oc=AdlAimOaxNjLuqBgX1EbaQS5v0d_81rfg2DP0GW8JQzn63Rw-vbuMOYns8KapiVGYjo&_nc_zt=23&_nc_ht=scontent.fcnq2-1.fna&_nc_gid=rtPXN1aEamW0P8hgCAAMFA&oh=00_Afol2xtZpLwm603W9ePInjqI2AlZLkh0KGECClYaAqxUgA&oe=6965CC3E">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-xl font-tech font-bold mb-2">Sillon 2</h3>
+                        <p class="text-gray-400 text-sm mb-6 leading-relaxed">Optimización de espacio con máxima profundidad para el relax absoluto.</p>
+                        <a href="https://wa.me/5493624656549?text=Hola!%20Me%20interesa%20el%20modelo%20Esquinero%20MATRIX" 
+                           class="block text-center border border-white/20 py-4 rounded-xl font-tech text-[10px] tracking-[0.2em] hover:bg-white hover:text-black transition">
+                            CONSULTAR PRECIO
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-3xl overflow-hidden group">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://scontent.fcnq2-1.fna.fbcdn.net/v/t39.30808-6/598073420_1284115540425823_1162003923358939695_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=833d8c&_nc_ohc=lEEziC3iZA0Q7kNvwF4aljn&_nc_oc=Adl46cDqakD-hEuAC4roTBuv-B0YOYFUyBBTD3HZPkc-FL8KfIXFAYIqhyYrYAi34cM&_nc_zt=23&_nc_ht=scontent.fcnq2-1.fna&_nc_gid=hFNMjlcKRqN9W7aqcGkFIA&oh=00_AfoOA7sGwfeQ0ACU8ROJ2VzAISsH2v21QJqRJv_tmy3hFQ&oe=6965D2F4">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-xl font-tech font-bold mb-2">Sillon 3</h3>
+                        <p class="text-gray-400 text-sm mb-6 leading-relaxed">Optimización de espacio con máxima profundidad para el relax absoluto.</p>
+                        <a href="https://wa.me/5493624656549?text=Hola!%20Me%20interesa%20el%20modelo%20Esquinero%20MATRIX" 
+                           class="block text-center border border-white/20 py-4 rounded-xl font-tech text-[10px] tracking-[0.2em] hover:bg-white hover:text-black transition">
+                            CONSULTAR PRECIO
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-3xl overflow-hidden group">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://scontent.fcnq2-2.fna.fbcdn.net/v/t39.30808-6/597283868_1279391977564846_8169266701525554292_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=833d8c&_nc_ohc=3CGCN2fLRgAQ7kNvwFd4y-B&_nc_oc=AdmTxmZJKfJ2ffcQsnYWz3aI30Ra-dN4-Zq4TX5b6aYAiwFeIEOiJWTvRz4csFZa9gM&_nc_zt=23&_nc_ht=scontent.fcnq2-2.fna&_nc_gid=yCAL2xwYUtFjP6yglnA4Rg&oh=00_Afre7-1xe24Awuz1SKgn38OoiUjnWGnK3xg6DVWtiKfIcg&oe=696600FF">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-xl font-tech font-bold mb-2">Cortinas 3</h3>
+                        <p class="text-gray-400 text-sm mb-6 leading-relaxed">Optimización de espacio con máxima profundidad para el relax absoluto.</p>
+                        <a href="https://wa.me/5493624656549?text=Hola!%20Me%20interesa%20el%20modelo%20Esquinero%20MATRIX" 
+                           class="block text-center border border-white/20 py-4 rounded-xl font-tech text-[10px] tracking-[0.2em] hover:bg-white hover:text-black transition">
+                            CONSULTAR PRECIO
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-3xl overflow-hidden group">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://scontent.fcnq2-1.fna.fbcdn.net/v/t39.30808-6/597170111_1284115733759137_6283704775649908664_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Nvm0zzUyRq0Q7kNvwHvNRoB&_nc_oc=AdlAimOaxNjLuqBgX1EbaQS5v0d_81rfg2DP0GW8JQzn63Rw-vbuMOYns8KapiVGYjo&_nc_zt=23&_nc_ht=scontent.fcnq2-1.fna&_nc_gid=rtPXN1aEamW0P8hgCAAMFA&oh=00_Afol2xtZpLwm603W9ePInjqI2AlZLkh0KGECClYaAqxUgA&oe=6965CC3E">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-xl font-tech font-bold mb-2">Sillon 4</h3>
+                        <p class="text-gray-400 text-sm mb-6 leading-relaxed">Optimización de espacio con máxima profundidad para el relax absoluto.</p>
+                        <a href="https://wa.me/5493624656549?text=Hola!%20Me%20interesa%20el%20modelo%20Esquinero%20MATRIX" 
+                           class="block text-center border border-white/20 py-4 rounded-xl font-tech text-[10px] tracking-[0.2em] hover:bg-white hover:text-black transition">
+                            CONSULTAR PRECIO
+                        </a>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-3xl overflow-hidden group">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://scontent.fcnq2-1.fna.fbcdn.net/v/t39.30808-6/605744443_1297770675726976_6852735988696574183_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=833d8c&_nc_ohc=63yo8EiNQ-4Q7kNvwGaEK_q&_nc_oc=Adk93JNDqBG6p2SIiPyvrAhexqf_M5754cmgxxH3WNg0F9W6VJQQ9PtlyN0_Guo3rmE&_nc_zt=23&_nc_ht=scontent.fcnq2-1.fna&_nc_gid=9qn4OsQcaEbPrSUHDKE_iw&oh=00_AfoXo5OtZCT45Cdu9axISjQu68c74zbiRQIqy5ffnRfJtg&oe=6965F679" class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-xl font-tech font-bold mb-2">Respaldo de Cama</h3>
+                        <p class="text-gray-400 text-sm mb-6 leading-relaxed">La pieza central de tu living. Elegancia minimalista y robustez extrema.</p>
+                        <a href="https://wa.me/5493624656549?text=Hola!%20Me%20interesa%20el%20modelo%20Camastro%20TITAN" 
+                           class="block text-center border border-white/20 py-4 rounded-xl font-tech text-[10px] tracking-[0.2em] hover:bg-white hover:text-black transition">
+                            CONSULTAR PRECIO
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="ubicacion" class="py-24 relative overflow-hidden">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row gap-12 items-center">
+                
+                <div class="md:w-1/3 z-10">
+                    <p class="font-tech text-amber-500 tracking-[0.5em] mb-4 text-sm">𝑳𝑶𝑪𝑨𝑳𝑰𝒁𝑨𝑪𝑰𝑶𝑵</p>
+                    <h2 class="text-4xl font-tech font-bold mb-6 text-white">DONDE <span class="text-amber-500">ESTAMOS</span></h2>
+                    <div class="gradient-border w-24 mb-8"></div>
+                    
+                    <div class="space-y-6 text-gray-400">
+                        <div class="flex items-start space-x-4">
+                            <i class="fas fa-map-marker-alt text-amber-500 mt-1 shadow-[0_0_10px_rgba(245,158,11,0.5)]"></i>
+                            <div>
+                                <p class="text-white font-bold">Dirección Central</p>
+                                <p class="text-sm">Resistencia, Chaco, Argentina</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4">
+                            <i class="fas fa-clock text-amber-500 mt-1 shadow-[0_0_10px_rgba(245,158,11,0.5)]"></i>
+                            <div>
+                                <p class="text-white font-bold">Horarios de Atención</p>
+                                <p class="text-sm">Lunes a Sábados: 10:00 - 19:00hs</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="https://www.google.com/maps/search/Arturo+Illia+625" target="_blank" 
+                       class="mt-10 inline-block bg-transparent border border-amber-500 text-amber-500 px-8 py-3 rounded-full font-tech text-[10px] tracking-widest hover:bg-amber-500 hover:text-black transition duration-500">
+                        ABRIR EN GPS
+                    </a>
+                </div>
+
+                <div class="md:w-2/3 w-full h-[450px] relative">
+                    <div class="absolute inset-0 border border-white/10 rounded-3xl z-20 pointer-events-none"></div>
+                    <div class="glass-card w-full h-full rounded-3xl overflow-hidden p-2 shadow-2xl">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3540.3800323424134!2d-58.98506862529917!3d-27.457425716181913!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94450cee16a20413%3A0x43e536d4436e7040!2sArturo%20Illia%20625%2C%20H3500AVM%20Resistencia%2C%20Chaco!5e0!3m2!1ses!2sar!4v1767898615553!5m2!1ses!2sar" width="800" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacto" class="border-t border-white/10 py-20 bg-black">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-10 md:mb-0">
+                <div class="font-tech text-3xl font-bold mb-4">DANIELES <span class="text-amber-500">SILLONES</span></div>
+                <p class="text-gray-500 text-xs tracking-widest uppercase">Somos Fabricantes</p>
+            </div>
+            <div class="flex space-x-12">
+                <div class="text-center">
+                    <p class="font-tech text-[10px] text-gray-500 mb-4">REDES SOCIALES</p>
+                    <div class="flex space-x-6">
+                        <a href="https://www.instagram.com/danieles_sillones_/" target="_blank" class="text-2xl hover:text-amber-500 transition"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/p/Danieles-sillones-100064821666087/" target="_blank" class="text-2xl hover:text-amber-500 transition"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-20 text-[10px] font-tech text-gray-700 tracking-[0.3em]">
+            &copy; 2026 / DERECHOS RESERVADOS
+        </div>
+    </footer>
+
+    <div class="fixed bottom-8 right-8 z-[100] group">
+        <div class="absolute bottom-full right-0 mb-4 w-48 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+            <div class="glass-card border-amber-500/50 p-3 rounded-xl text-right">
+                <p class="text-[10px] font-tech text-amber-500 leading-none mb-1">ONLINE</p>
+                <p class="text-[11px] text-white font-medium">Consultas</p>
+            </div>
+        </div>
+
+        <a href="https://wa.me/5493624656549?text=Hola%20Danieles%20Sillones!%20Quisiera%20recibir%20asesoramiento%20personalizado." 
+           target="_blank" 
+           class="relative flex items-center justify-center w-16 h-16 bg-[#25D366] rounded-2xl shadow-[0_0_20px_rgba(37,211,102,0.4)] hover:shadow-[0_0_30px_rgba(37,211,102,0.6)] hover:-translate-y-1 transition-all duration-300 overflow-hidden">
+            
+            <div class="absolute inset-0 bg-gradient-to-tr from-white/20 to-transparent"></div>
+            
+            <i class="fab fa-whatsapp text-3xl text-white relative z-10"></i>
+            
+            <span class="absolute inset-0 rounded-2xl border-2 border-[#25D366] animate-ping opacity-20"></span>
+        </a>
+
+        <div class="absolute -top-1 -right-1 w-4 h-4 bg-amber-500 rounded-full border-4 border-[#050505] z-20"></div>
+    </div>
+
+    <style>
+        @keyframes ping-slow {
+            75%, 100% {
+                transform: scale(1.5);
+                opacity: 0;
+            }
+        }
+        .animate-ping {
+            animation: ping-slow 2s cubic-bezier(0, 0, 0.2, 1) infinite;
+        }
+    </style>
+
+</body>
+</html>
